@@ -1,12 +1,18 @@
-# Speeder Bike 1.0.19
+# Speeder Bike 1.0.20
 
-For Crimson Desert exe 1.0.0.4014 (game 2.07.01), exe 1.0.0.3999 (game
+For Crimson Desert exe 1.0.0.4090 (game 2.07.02), exe 1.0.0.4014 (game
+2.07.01), exe 1.0.0.3999 (game
 2.07.00), exe 1.0.0.3850 (game 2.06.01,
 the hotfix of 30 November 2026) and exe 1.0.0.3840 (game 2.06.00), with or without the DLC. On 1.0.0.3732 use 1.0.14, and on 1.0.0.3663
 use 1.0.13. Builds for the earlier exes, 1.0.0.3576,
 1.0.0.3527, 1.0.0.3479, 1.0.0.3462,
 1.0.0.3460, 1.0.0.3446, 1.0.0.3424, 1.0.0.3392 and 1.0.0.2976, do not run
 properly on it.
+
+1.0.20 is the port to 4090. Game 2.07.02 moved the code the aim fix patches,
+so 1.0.19 can't find it there. 1.0.20 has the new spot and the 4090 addresses,
+and keeps the 4014 ones. It is checked against the 4090 exe and not tested in
+play. If you play it on 4090, please say how it went, working or not.
 
 1.0.19 is the port to 4014. 1.0.18 can't find the game's loading message there,
 so it never gives your save the speeder. 1.0.19 finds it by the game's own code
@@ -106,7 +112,8 @@ with a label and range for each.
 
 Both plugins can be installed together, and each mount gets its own entry
 in the saddle wedge. On 3840 and 3850 Broomy needs to be 1.0.15 or
-later, on 3999 it needs 1.0.17, and on 4014 it needs 1.0.18. 1.0.15 runs on 3850 unchanged. Kliff keeps his speeder pose on the speeder and his
+later, on 3999 it needs 1.0.17, on 4014 it needs 1.0.18, and on 4090 it needs
+1.0.18 or later. 1.0.15 runs on 3850 unchanged. Kliff keeps his speeder pose on the speeder and his
 broom pose on Broomy. With both installed, the engine and the speeder's poses
 follow the mount he is on from the moment he starts getting on, so the
 engine stays quiet on Broomy even when he goes straight from one to the
