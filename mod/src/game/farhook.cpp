@@ -352,11 +352,11 @@ namespace bm::farhook
     }
 
     uintptr_t Locate(const char* pattern, uintptr_t rva, uintptr_t rvaOlder, uintptr_t rvaOldest, uintptr_t rvaMore,
-                     uintptr_t rvaLast)
+                     uintptr_t rvaLast, uintptr_t rvaEarliest)
     {
         const uintptr_t hit = bm::mem::FindUnique(pattern);
         if (hit) return hit;
-        const uintptr_t tries[5] = { rva, rvaOlder, rvaOldest, rvaMore, rvaLast };
+        const uintptr_t tries[6] = { rva, rvaOlder, rvaOldest, rvaMore, rvaLast, rvaEarliest };
         for (const uintptr_t r : tries)
         {
             const uintptr_t at = bm::mem::Game().base + r;

@@ -19,19 +19,23 @@
 
 namespace bm::sig
 {
-    // Where each hooked entry is on exe 1.0.0.4014, for farhook::Locate:
+    // Where each hooked entry is on exe 1.0.0.4090, for farhook::Locate:
     // Broomy.asi hooks the same entries first, and a pattern that starts at
     // an entry no longer matches once a hook is on it. 3663's and 3576's in
     // comments. On 3732 with the 3663 values, Broomy hid the patterns and
     // the stale addresses held no jump, so the speeder was not served.
-    inline constexpr uintptr_t kRva_LoaderFindSource = 0x15A3BF0;     // 0x1579290 on 3850, 0x15793A0 on 3840, 0x14F06D0 on 3732
-    inline constexpr uintptr_t kRva_LoaderIndexOf = 0x15A5190;         // 0x157A830 on 3850, 0x157A940 on 3840, 0x14F1C70 on 3732
-    inline constexpr uintptr_t kRva_LoaderExists = 0x15A5200;          // 0x157A8A0 on 3850, 0x157A9B0 on 3840, 0x14F1CE0 on 3732
-    inline constexpr uintptr_t kRva_ResourceRead = 0x15A3E90;          // 0x1579530 on 3850, 0x1579640 on 3840, 0x14F0970 on 3732
-    inline constexpr uintptr_t kRva_AppearanceLoad = 0x27B0BD0;        // 0x2790640 on 3850, 0x2790750 on 3840, 0x26A0E30 on 3732
-    inline constexpr uintptr_t kRva_SendRequest = 0x3BB7A0;            // 0x3B52C0 on 3850 and 3840, 0x3A9D70 on 3732
-    inline constexpr uintptr_t kRva_ServerHire = 0x301DA00;            // 0x3000B00 on 3850, 0x3000BF0 on 3840, 0x2EBBF00 on 3732
-    // Each also has its 3999, 3850, 3840 and 3732 addresses below, kept for those builds.
+    inline constexpr uintptr_t kRva_LoaderFindSource = 0x15A61A0;     // 0x1579290 on 3850, 0x15793A0 on 3840, 0x14F06D0 on 3732
+    inline constexpr uintptr_t kRva_LoaderIndexOf = 0x15A7740;         // 0x157A830 on 3850, 0x157A940 on 3840, 0x14F1C70 on 3732
+    inline constexpr uintptr_t kRva_LoaderExists = 0x15A77B0;          // 0x157A8A0 on 3850, 0x157A9B0 on 3840, 0x14F1CE0 on 3732
+    inline constexpr uintptr_t kRva_ResourceRead = 0x15A6440;          // 0x1579530 on 3850, 0x1579640 on 3840, 0x14F0970 on 3732
+    inline constexpr uintptr_t kRva_AppearanceLoad = 0x27B33A0;        // 0x2790640 on 3850, 0x2790750 on 3840, 0x26A0E30 on 3732
+    inline constexpr uintptr_t kRva_SendRequest = 0x3BB980;            // 0x3B52C0 on 3850 and 3840, 0x3A9D70 on 3732
+    inline constexpr uintptr_t kRva_ServerHire = 0x30202E0;            // 0x3000B00 on 3850, 0x3000BF0 on 3840, 0x2EBBF00 on 3732
+    // Each also has its 4014, 3999, 3850, 3840 and 3732 addresses below, kept for those builds.
+    inline constexpr uintptr_t kRva4014_LoaderFindSource = 0x15A3BF0, kRva4014_LoaderIndexOf = 0x15A5190,
+                               kRva4014_LoaderExists = 0x15A5200, kRva4014_ResourceRead = 0x15A3E90,
+                               kRva4014_AppearanceLoad = 0x27B0BD0, kRva4014_SendRequest = 0x3BB7A0,
+                               kRva4014_ServerHire = 0x301DA00, kRva4014_ServerMoveHandler = 0x2DAE160;
     inline constexpr uintptr_t kRva3999_LoaderFindSource = 0x15A3B20, kRva3999_LoaderIndexOf = 0x15A50C0,
                                kRva3999_LoaderExists = 0x15A5130, kRva3999_ResourceRead = 0x15A3DC0,
                                kRva3999_AppearanceLoad = 0x27B0B00, kRva3999_SendRequest = 0x3BB7A0,
@@ -48,7 +52,7 @@ namespace bm::sig
                                kRva3732_LoaderExists = 0x14F1CE0, kRva3732_ResourceRead = 0x14F0970,
                                kRva3732_AppearanceLoad = 0x26A0E30, kRva3732_SendRequest = 0x3A9D70,
                                kRva3732_ServerHire = 0x2EBBF00, kRva3732_ServerMoveHandler = 0x2C57D00;
-    inline constexpr uintptr_t kRva_ServerMoveHandler = 0x2DAE160;     // 0x2D901A0 on 3850, 0x2D90290 on 3840, 0x2C57D00 on 3732
+    inline constexpr uintptr_t kRva_ServerMoveHandler = 0x2DB09C0;     // 0x2D901A0 on 3850, 0x2D90290 on 3840, 0x2C57D00 on 3732
 
     // ---- Files -------------------------------------------------------------
 
